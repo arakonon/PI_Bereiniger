@@ -1,0 +1,6 @@
+# pii-scrubber
+# Stufe 1 (Regex): Keine externen Abhängigkeiten – nur Python stdlib.
+
+# Stufe 2 (MLX-NER, optional):
+# mlx-lm>=0.28
+# transformers>=4.40
