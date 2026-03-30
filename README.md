@@ -1,7 +1,6 @@
 # pii-scrubber
 
-Entfernt personenbezogene Daten (PII) aus deutschen/österreichischen Texten und ersetzt sie durch deterministische Platzhalter — damit du Texte sicher in LLMs wie Claude oder GPT eingeben kannst.
-
+Entfernt personenbezogene Daten (PII) aus deutschen/österreichischen Texten und ersetzt sie durch deterministische Platzhalter
 ## Was wird erkannt?
 
 | Typ | Beispiel | Platzhalter |
@@ -15,7 +14,7 @@ Entfernt personenbezogene Daten (PII) aus deutschen/österreichischen Texten und
 | Firmen | `Muster GmbH` | `{{COMPANY_1}}` *(nur mit `--mlx`)* |
 | Orte | `München` | `{{LOCATION_1}}` *(nur mit `--mlx`)* |
 
-**Deterministisch:** Dieselbe Entität bekommt immer denselben Platzhalter — auch über mehrere Dokumente hinweg (solange dieselbe Mapping-Datei verwendet wird).
+**Deterministisch:** Dieselbe Entität bekommt immer denselben Platzhalter. Auch über mehrere Dokumente hinweg (solange dieselbe Mapping-Datei verwendet wird).
 
 ---
 
